@@ -1,4 +1,4 @@
-# redgen
+# spree_comments
 
 I learned [touch typing](https://en.wikipedia.org/wiki/Touch_typing) several years ago. And I can write blind almost everything.
 
